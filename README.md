@@ -18,8 +18,7 @@
 
 ### Тестирование
 
-<скриншот/>
-<скриншот/>
+<img width="433" height="59" alt="image" src="https://github.com/user-attachments/assets/0bf089ab-e227-424d-8f5b-22334afee974" />
 
 ---
 
@@ -41,8 +40,7 @@
 
 ### Тестирование
 
-<скриншот/>
-<скриншот/>
+<img width="453" height="103" alt="image" src="https://github.com/user-attachments/assets/898e2f35-c177-470a-baf9-5649fadbc0c5" />
 
 ---
 
@@ -67,8 +65,7 @@
 
 ### Тестирование
 
-<скриншот/>
-<скриншот/>
+<img width="414" height="199" alt="image" src="https://github.com/user-attachments/assets/6ebad371-ae5a-43ff-9de7-ba2043d7f334" />
 
 ---
 
@@ -90,8 +87,7 @@
 
 ### Тестирование
 
-<скриншот/>
-<скриншот/>
+<img width="406" height="202" alt="image" src="https://github.com/user-attachments/assets/9c8415f1-3e0d-47e3-892c-293687e4b608" />
 
 ---
 
@@ -112,8 +108,7 @@
 
 ### Тестирование
 
-<скриншот/>
-<скриншот/>
+<img width="527" height="187" alt="image" src="https://github.com/user-attachments/assets/9449f89c-a4c7-4c24-b731-044debff0dd3" />
 
 ---
 
@@ -135,5 +130,4 @@
 
 ### Тестирование
 
-<скриншот/>
-<скриншот/>
+<img width="281" height="228" alt="image" src="https://github.com/user-attachments/assets/97a86f4d-6999-4a56-9af4-fda3c1c1feb8" />
